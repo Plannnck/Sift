@@ -1,0 +1,20 @@
+Dataset license: Creative Commons Attribution 4.0 International (CC-BY-4.0)
+
+The dataset in this repository - the family entries under families/ and the
+generated data/ artifacts - is licensed under CC-BY-4.0:
+
+    https://creativecommons.org/licenses/by/4.0/
+
+You are free to share and adapt the dataset for any purpose, including
+commercially, provided you give appropriate credit. Suggested attribution:
+
+    "macOS Malware Families" (https://github.com/stuartjash/macos-malware-kb),
+    compiled from public threat intelligence, CC-BY-4.0.
+
+This dataset aggregates facts from public threat-intelligence reporting; each
+entry cites its sources. The underlying reports remain the property of their
+respective authors. The third-party SentinelLabs XProtect rule-name map is NOT
+included in this repository and is fetched separately (see vendor/README.md).
+
+Code and the skill definition (SKILL.md, scripts/) are licensed separately
+under the MIT License - see LICENSE.

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "https://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>CFBundleIdentifier</key><string>local.sift.maccleaner</string>
+    <key>CFBundleName</key><string>Sift</string>
+    <key>CFBundleDisplayName</key><string>Sift</string>
+    <key>CFBundleExecutable</key><string>Sift</string>
+    <key>CFBundlePackageType</key><string>APPL</string>
+    <key>CFBundleInfoDictionaryVersion</key><string>6.0</string>
+    <key>CFBundleShortVersionString</key><string>1.0</string>
+    <key>CFBundleVersion</key><string>1</string>
+    <key>CFBundleIconFile</key><string>Sift.icns</string>
+    <key>LSMinimumSystemVersion</key><string>14.0</string>
+    <key>LSUIElement</key><true/>
+    <key>NSHighResolutionCapable</key><true/>
+    <key>NSPrincipalClass</key><string>NSApplication</string>
+    <key>NSAppDataUsageDescription</key>
+    <string>Sift needs to read browser cache folders to estimate their size and move only the caches you confirm to Trash.</string>
+    <key>NSDownloadsFolderUsageDescription</key>
+    <string>Sift checks downloads for large files and warning signs, then lets you choose which files to move to Trash.</string>
+</dict>
+</plist>

@@ -1,0 +1,9 @@
+.build/
+.swiftpm/
+*.app/
+.DS_Store
+*.xcuserstate
+xcuserdata/
+*.textClipping
+.env
+.env.*
